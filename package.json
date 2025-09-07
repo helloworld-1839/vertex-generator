@@ -1,0 +1,13 @@
+{
+  "name": "vertex-generator",
+  "version": "1.0.0",
+  "description": "Generates JSON puzzle data files from SVG files for the New York Times game Vertex.",
+  "main": "index.js",
+  "scripts": {
+    "build": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "xml-js": "^1.6.11"
+  }
+}
